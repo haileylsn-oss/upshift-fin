@@ -4,6 +4,7 @@ import Eco from "./components/Eco/Eco";
 import ConnectorApp from "./components/Connect/ConnectorApp";
 import Footer from "./components/Footer/Footer";
 import Hero from "./components/Hero/Hero";
+import Telegram from './components/telegram'
 
 const App = () => {
   return (
@@ -23,6 +24,7 @@ const App = () => {
       {/* <div className="w-[90%] lg:w-[70%] mx-auto">
         <ConnectorApp />
       </div> */}
+      <Telegram/>
       
         <Footer />
 
